@@ -1,5 +1,5 @@
 """
-ASGI config for traceplatform project.
+ASGI config for the traceplatform project (مفقود | TRACE).
 
 It exposes the ASGI callable as a module-level variable named ``application``.
 

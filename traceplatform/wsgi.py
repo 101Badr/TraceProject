@@ -1,5 +1,5 @@
 """
-WSGI config for traceplatform project.
+WSGI config for the traceplatform project (مفقود | TRACE).
 
 It exposes the WSGI callable as a module-level variable named ``application``.
 
