@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# TRACE project additions
+# Secrets and environment files (keep only the example template)
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# User-uploaded media
+media/
+
+# Python temp files
+*.pyo
+*.tmp
